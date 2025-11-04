@@ -10,6 +10,10 @@
 
 </div>
 
+<a href="https://glama.ai/mcp/servers/@leandrogavidia/vechain-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@leandrogavidia/vechain-mcp-server/badge" alt="VeChain Server MCP server" />
+</a>
+
 ## Integration
 
 Register the server in your MCP-aware host configuration.
